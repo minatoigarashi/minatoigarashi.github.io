@@ -1,7 +1,7 @@
 (() => {
   document.getElementById("print")?.addEventListener("click", () => window.print());
 
-  const links = [...document.querySelectorAll(".toc a")];
+  const links = [...document.querySelectorAll(".toc-top")];
   const sections = links.map((a) => document.querySelector(a.getAttribute("href")));
   let ticking = false;
 
