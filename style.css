@@ -216,7 +216,6 @@ section:last-of-type { border-bottom: 0; }
   letter-spacing: 0.06em;
 }
 .sec-title + .sub { margin-top: 8px; }
-.lead { font-size: 16.5px; line-height: 2; }
 .note {
   font-size: 13.5px;
   line-height: 1.9;
@@ -224,29 +223,10 @@ section:last-of-type { border-bottom: 0; }
 }
 
 /* 職務要約 */
-.areas {
-  margin: 20px 0 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--line);
-}
-.areas li {
-  display: grid;
-  grid-template-columns: 13em minmax(0, 1fr);
-  gap: 4px 20px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--line);
-}
-.areas b {
-  font-size: 14.5px;
-  line-height: 1.85;
-  color: var(--navy);
-}
-.areas p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.85;
-  color: var(--sub);
+.summary p {
+  font-size: 16px;
+  line-height: 2;
+  margin-bottom: 1.2em;
 }
 
 /* 自己PR */
@@ -560,7 +540,7 @@ section:last-of-type { border-bottom: 0; }
   section { padding-top: 44px; }
   .sec-title { font-size: 21px; }
   .catch { font-size: 16px; }
-  .areas li { grid-template-columns: 1fr; gap: 0; }
+  .summary p { font-size: 15.5px; }
   .skill-grid { grid-template-columns: 1fr; }
   .skill-more { grid-template-columns: 1fr; gap: 0; }
   .skill-more dt { margin-top: 8px; }
@@ -588,9 +568,8 @@ section:last-of-type { border-bottom: 0; }
   section { padding: 16px 0 4px; break-inside: auto; }
   .sec-title { font-size: 13pt; margin-bottom: 8px; }
   .sub { margin: 12px 0 4px; font-size: 10.5pt; }
-  .lead, #pr p, .points li { font-size: 10pt; line-height: 1.7; }
-  .areas li { grid-template-columns: 11em minmax(0, 1fr); padding: 5px 0; break-inside: avoid; }
-  .areas b, .areas p { font-size: 9.5pt; line-height: 1.6; }
+  .summary p, #pr p, .points li { font-size: 10pt; line-height: 1.7; }
+  .summary p { margin-bottom: 0.6em; }
   .strengths li { padding: 6px 0 6px 2.2em; break-inside: avoid; }
   .strengths li::before { top: 7px; }
   .strengths b { font-size: 10pt; }
