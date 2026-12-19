@@ -259,9 +259,10 @@ section:last-of-type { border-bottom: 0; }
   line-height: 1.85;
   color: var(--sub);
 }
-.points { margin: 0; padding-left: 1.3em; }
+.points { margin: 0 0 1em; padding-left: 1.3em; }
 .points li { margin: 6px 0; line-height: 1.9; }
 #pr p { line-height: 2; }
+#pr .after-list { margin-top: 0.6em; }
 
 /* スキル */
 .legend {
